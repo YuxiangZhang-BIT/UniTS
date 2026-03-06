@@ -3,7 +3,7 @@
 <p>
 
 <h1 align="center"><a href="http://arxiv.org/abs/2512.04461" style="color:#9C276A">
-UniTS: Unified Time Series Generative Model for Remote Sensing</a></h1>
+UniTS: Unified Spatio-Temporal Generative Model for Remote Sensing</a></h1>
 <h4 align="center"> If our project helps you, please give us a star ⭐ on GitHub to support us.</h4>
 
 <div align="center">
