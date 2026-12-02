@@ -1,0 +1,8 @@
+data: forecasting_TS-S12
+root: ./UniTS-Datasets/TS-S12
+train_data_path: ./data_split/TS_S12_train.csv
+test_data_path: ./data_split/TS_S12_test.csv
+input_size: 128
+num_samples: 12
+diffusion_config: configs/time_series_forecasting/UniTS_TS_S12.yaml
+

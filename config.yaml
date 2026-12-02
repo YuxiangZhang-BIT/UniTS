@@ -1,0 +1,129 @@
+!!python/object:argparse.Namespace
+config: configs/time_series_forecasting/GreenEarth.yaml
+results_dir: ./results/
+model: UniTS
+epochs: 1400
+global_batch_size: 10
+global_seed: 233
+num_workers: 8
+log_every: 100
+ckpt_every: 10000
+sample_every: 5000
+wandb: false
+ckpt: null
+path_type: Linear
+prediction: velocity
+loss_weight: null
+sample_eps: null
+train_eps: null
+data: forecastingGE_GreenEarth
+train_root: /lustre1/g/geog_geors/yxzhang/data/earthnet2021x/train_h5
+test_root: /lustre1/g/geog_geors/yxzhang/data/earthnet2021x/iid_h5
+train_data_path: ./data_split/GreenEarth_train_path_h5.txt
+test_data_path: ./data_split/GreenEarth_iid_path_h5.txt
+input_size: 128
+num_samples: 12
+diffusion_config: configs/time_series_forecasting/UniTS_GreenEarth.yaml
+params: &id003 !!python/object:omegaconf.dictconfig.DictConfig
+    _metadata: !!python/object:omegaconf.base.ContainerMetadata
+        ref_type: &id002 !!python/name:typing.Any ''
+        object_type: &id001 !!python/name:builtins.dict ''
+        optional: true
+        key: params
+        flags: {}
+        flags_root: false
+        resolver_cache: !!python/object/apply:collections.defaultdict [*id001]
+        key_type: *id002
+        element_type: *id002
+    _parent: !!python/object:omegaconf.dictconfig.DictConfig
+        _metadata: !!python/object:omegaconf.base.ContainerMetadata
+            ref_type: *id002
+            object_type: *id001
+            optional: true
+            key: null
+            flags: {}
+            flags_root: false
+            resolver_cache: !!python/object/apply:collections.defaultdict [*id001]
+            key_type: *id002
+            element_type: *id002
+        _parent: null
+        _content:
+            params: *id003
+    _content:
+        in_channels: !!python/object:omegaconf.nodes.AnyNode
+            _metadata: !!python/object:omegaconf.base.Metadata
+                ref_type: *id002
+                object_type: null
+                optional: true
+                key: in_channels
+                flags: {}
+                flags_root: false
+                resolver_cache: !!python/object/apply:collections.defaultdict [*id001]
+            _parent: *id003
+            _val: 4
+        out_channels: !!python/object:omegaconf.nodes.AnyNode
+            _metadata: !!python/object:omegaconf.base.Metadata
+                ref_type: *id002
+                object_type: null
+                optional: true
+                key: out_channels
+                flags: {}
+                flags_root: false
+                resolver_cache: !!python/object/apply:collections.defaultdict [*id001]
+            _parent: *id003
+            _val: 4
+        cond_in_channels: !!python/object:omegaconf.nodes.AnyNode
+            _metadata: !!python/object:omegaconf.base.Metadata
+                ref_type: *id002
+                object_type: null
+                optional: true
+                key: cond_in_channels
+                flags: {}
+                flags_root: false
+                resolver_cache: !!python/object/apply:collections.defaultdict [*id001]
+            _parent: *id003
+            _val: 4
+        temporal_n_frames: !!python/object:omegaconf.nodes.AnyNode
+            _metadata: !!python/object:omegaconf.base.Metadata
+                ref_type: *id002
+                object_type: null
+                optional: true
+                key: temporal_n_frames
+                flags: {}
+                flags_root: false
+                resolver_cache: !!python/object/apply:collections.defaultdict [*id001]
+            _parent: *id003
+            _val: 10
+        temporal_pred_frames: !!python/object:omegaconf.nodes.AnyNode
+            _metadata: !!python/object:omegaconf.base.Metadata
+                ref_type: *id002
+                object_type: null
+                optional: true
+                key: temporal_pred_frames
+                flags: {}
+                flags_root: false
+                resolver_cache: !!python/object/apply:collections.defaultdict [*id001]
+            _parent: *id003
+            _val: 10
+        attention_mode: !!python/object:omegaconf.nodes.AnyNode
+            _metadata: !!python/object:omegaconf.base.Metadata
+                ref_type: *id002
+                object_type: null
+                optional: true
+                key: attention_mode
+                flags: {}
+                flags_root: false
+                resolver_cache: !!python/object/apply:collections.defaultdict [*id001]
+            _parent: *id003
+            _val: math
+        rescale: !!python/object:omegaconf.nodes.AnyNode
+            _metadata: !!python/object:omegaconf.base.Metadata
+                ref_type: *id002
+                object_type: null
+                optional: true
+                key: rescale
+                flags: {}
+                flags_root: false
+                resolver_cache: !!python/object/apply:collections.defaultdict [*id001]
+            _parent: *id003
+            _val: false

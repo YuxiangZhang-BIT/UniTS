@@ -1,0 +1,5 @@
+data: seg_MUDS
+root: ./data/Muds
+input_size: 128
+num_samples: 12
+diffusion_config: configs/time_series_semantic_change_detection/UniTS_MUDS.yaml

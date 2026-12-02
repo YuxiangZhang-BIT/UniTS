@@ -1,0 +1,11 @@
+params:
+  in_channels: 2 # the number of input channels 
+  out_channels: 2 # the number of output channels 
+  cond_in_channels: 3 # the number of condition channels 
+  temporal_n_frames: 6 # The sequence length of each input during training/inference
+  num_classes: 2
+  ignore_index: 2
+  class_names: ["not building", "building"]
+  attention_mode: 'math' # 'flash' or 'math'
+  rescale: True
+  domain_shift: True

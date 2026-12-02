@@ -1,0 +1,9 @@
+data: cloudremoval_TS-S12CR
+model: UniTS
+root: ./UniTS-Datasets/TS-S12CR
+train_data_path: ./data_split/TS_S12CR_train.csv
+test_data_path: ./data_split/TS_S12CR_test.csv
+input_size: 128
+num_samples: 12
+diffusion_config: configs/time_series_cloud_removal/UniTS.yaml
+

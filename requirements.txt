@@ -1,0 +1,10 @@
+torch==2.4.0
+torchvision==0.19.0
+timm==1.0.15
+torchdiffeq==0.2.5
+torchgeometry==0.1.2
+pyproj==3.7.1
+einops==0.8.1
+prodict==0.8.20
+xarray==2025.4.0
+h5py==3.13.0

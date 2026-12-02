@@ -1,0 +1,12 @@
+params:
+  in_channels: 6 # the number of input channels 
+  out_channels: 6 # the number of output channels 
+  cond_in_channels: 4 # the number of condition channels 
+  temporal_n_frames: 6 # The sequence length of each input during training/inference
+  num_classes: 6
+  ignore_index: 6
+  class_names: ['impervious surface', 'agriculture', 'forest & other vegetation', 
+                                                 'wetlands', 'soil', 'water']
+  attention_mode: 'math' # 'flash' or 'math'
+  rescale: True
+  domain_shift: True

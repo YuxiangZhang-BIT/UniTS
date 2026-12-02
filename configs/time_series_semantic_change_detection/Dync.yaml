@@ -1,0 +1,5 @@
+data: seg_Dync
+root: ./data/DynamicEarthNet
+input_size: 128
+num_samples: 12
+diffusion_config: configs/time_series_semantic_change_detection/UniTS_Dync.yaml

@@ -1,0 +1,7 @@
+params:
+  in_channels: 10 # the number of input channels 
+  out_channels: 10 # the number of output channels 
+  cond_in_channels: 12 # the number of condition channels 
+  temporal_n_frames: 8 # The sequence length of each input during training/inference
+  attention_mode: 'math' # 'flash' or 'math'
+  rescale: True

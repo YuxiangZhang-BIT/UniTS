@@ -1,0 +1,8 @@
+params:
+  in_channels: 10 # the number of input channels
+  out_channels: 10 # the number of output channels
+  cond_in_channels: 10
+  temporal_n_frames: 4
+  temporal_pred_frames: 4
+  attention_mode: 'math' # 'flash' or 'math'
+  rescale: True

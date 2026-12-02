@@ -1,0 +1,22 @@
+#!/bin/bash
+#SBATCH --ntasks=1
+#SBATCH --cpus-per-task=10
+#SBATCH --nodes=1
+#SBATCH --account=geog_geors
+#SBATCH --partition=l40s
+#SBATCH --qos=gpu
+#SBATCH --mem-per-cpu=5G
+#SBATCH --gres=gpu:2
+#SBATCH --time=168:00:00
+#SBATCH --output=logs/train_Reconstruction.out
+
+source activate torch2.4
+cd /home/yxzhang7/code/UniTS/
+nvidia-smi
+pwd
+module load cuda
+
+srun python -m torch.distributed.run --standalone --nnodes=1 --nproc_per_node=2 train_UniTS.py \
+    --config configs/time_series_reconstruction/TS-S12.yaml  --model UniTS \
+    --global-batch-size 10 --num-workers 8 \
+    --results-dir ./results/
